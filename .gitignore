@@ -1,0 +1,31 @@
+# Каталог сборки Qt Creator
+build/
+
+# Объекты и бинарники
+*.obj
+*.o
+*.exe
+*.lib
+*.a
+*.dll
+*.pdb
+*.ilk
+*.res
+*.rc
+
+# Артефакты moc/rcc/uic
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qm
+
+# clangd / индексы
+.cache/
+.qtc_clangd/
+
+# Файлы пользователя Qt Creator
+*.user
+
+# Системные файлы
+Thumbs.db
+Desktop.ini
