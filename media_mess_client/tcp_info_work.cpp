@@ -15,6 +15,7 @@ tcp_info_work::~tcp_info_work()
 }
 
 // Отправка служебной информации
+// формат сообщения : [user id][session id][data]
 void tcp_info_work::tcp_Send_inf_command()
 {
     if (!server_tcp_tx || server_tcp_tx->state() != QAbstractSocket::ConnectedState) {

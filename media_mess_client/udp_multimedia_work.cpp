@@ -51,7 +51,8 @@ void udp_multimedia_work::closeSockets()
         udpSocket_tx->close();
     }
 }
-
+// формат сообщения : [user id][session id][data][crc16]
+//
 void udp_multimedia_work::sendStream(const QByteArray &data)
 {
     if (!udpSocket_tx) {

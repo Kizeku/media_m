@@ -17,6 +17,13 @@ public:
 
     void tcp_Send_inf_command();// отправка служебной информации
 
+signals:
+    // События для окна логов
+    void errorTcpSocket(const QString &message); // ошибка tcp-сокета
+    void sucTcpConnection();                     // соединение установлено
+    void discTcpSocket();                        // соединение разорвано
+    void reciveTcpMsg(qint64 size);              // принят размер данных по tcp
+
 private slots:
     void tcp_recive_cmd();
 

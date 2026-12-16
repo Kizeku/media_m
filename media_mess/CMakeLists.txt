@@ -34,7 +34,7 @@ set_target_properties(appmedia_mess PROPERTIES
 )
 
 target_link_libraries(appmedia_mess
-    PRIVATE Qt6::Quick
+    PRIVATE Qt6::Quick Qt6::Network
 )
 
 install(TARGETS appmedia_mess

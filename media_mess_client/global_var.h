@@ -1,5 +1,12 @@
 #ifndef GLOBAL_VAR_H
 #define GLOBAL_VAR_H
+
+#define SERVER_IP   "100.104.31.8"
+#define SERVER_PORT_UDP 55009
+#define SERVER_PORT_TCP 55010
+
+
+
 enum{
     ACCEPT,     // команда попытка установить соединение
     RINGING,    // команда повторной попытки установить соединение
